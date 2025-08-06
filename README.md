@@ -1,70 +1,29 @@
-# Getting Started with Create React App
+# CEA
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Centro de automatizaciones es un software desarrollado en el framwork React que tiene como finalidad centralizar la redirección de automatizaciones.
 
-## Available Scripts
+## ¿Cómo funciona?
 
-In the project directory, you can run:
+El sistema cuenta con dos roles de usuario, administrador y común. El rol administrador puede registrar los demás usuarios en el sistema, registrar los sistemas y permisos. El sistema permite agregar sistemas registrando su nombre y su link, adicional a eso permite generar permisos, los permisos tienen asociado un sistema y pueden ser asignados y removidos de los usuarios. Los usuarios (de cualquier rol) podrán acceder únicamente a los sistemas asociados a los permisos que tenga el usuario.
 
-### `npm start`
+## Validación
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+El sistema realiza la validación del correo electrónico al momento de registrar el usuario. Se envía un correo electrónico con un código de validación que será solicitado al momento del usuario entrar al sistema y tendrá un tiempo de validez predefinido
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Recuperación de contraseña
 
-### `npm test`
+El sistema tiene dos caminos para la recuperación de contraseña. El primero es desde la página principal donde permite, por medio del usuario de ingreso o correo generar un mail de recuperación, en este correo será enviado un código de 6 digitos con tiempo de expiración predefinido que será solicitado por el sistema para generar el cambio de contraseña.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+La segunda forma es a través del usuario administrador, este podrá (en el módulo 'modificar usuario') generar una clave dinámica que será enviada al correo del usuario. Al momento en que se haga un ingreso al sistema con la clave dinámica el sistema permitirá al usuario cambiar la contraseña.
 
-### `npm run build`
+## Centralización
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+El sistema permite agregar casi cualquier desarrollo aparte pasando el token de sesión a todos los sistemas, permitiendo así que no se tengan que generar nuevos tokens en las APIs de los sistemas sino más bien, generando desarrollos independientes.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## API
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+La api de este sistema se encuentra en este mismo perfil.
 
-### `npm run eject`
+## Desarrollo
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+El desarrollo de este aplicativo se hizo con React y Js.
