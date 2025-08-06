@@ -1,0 +1,322 @@
+/*Establece los estilos para el contenedor principal del navbar*/
+.NV-navbar {
+    position:fixed ;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background-color: white;
+    color: #171717; 
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 0 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 1000;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/*Oculta el menú de navbar en los celulares*/
+.NV-mostrar-menu,
+.NV-esconder-menu {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #171717;
+    z-index: 1002;
+    transition: 0.4s;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/*Establece el icono del botón que acciona el menú en responsive*/
+.NV-mostrar-menu::before {
+    content: '☰'; 
+}
+
+/*Establece el icono para cerrar el menú cuando se active en el responsive*/
+.NV-esconder-menu::before {
+    content: '✕'; 
+}
+
+/*Esconde por defecto el checkbox cuando no está en responsive*/
+#NV-check {
+    display: none;
+}
+
+/*Establece estilos para el botón SALIR*/
+.NV-logo-link.logo-right {
+    margin-right: 10px;
+}
+
+/*Establece estilos para los titulos CEA y SALIR*/
+.NV-logo-titulo {
+    display: flex;
+    align-items: center;
+}
+
+/*Establece estilos para la funcionalidad de botón en CEA y SALIR*/
+.NV-logo-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+/*Establece funcionalidad cuando se pasa el click por encima de los botones CEA y SALIR*/
+.NV-logo-button:hover {
+    transform: scale(1.05);
+}
+
+/*Establece cambio de color para cuando se pasa el click por encima de los botones CEA y SALIR*/
+.NV-logo-button:hover .NV-logo-titulo h1,
+.NV-logo-button:focus .NV-logo-titulo h1 {
+    color: #383838;
+}
+
+/*Establece estilos para el botón CEA*/
+.NV-logo-link {
+    text-decoration: none;
+}
+
+/*Establece estilos para los textos dentro del navbar*/
+.NV-navbar h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    color: #171717;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+/*Establece el contenedor que contiene las listas de redirecciones*/
+.NV-menu-center-wrapper {
+    position: absolute; 
+    left: 50%; 
+    transform: translateX(-50%);
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100%; 
+}
+
+/*Establece los estilos a las listas no ordenadas dentro del nav */
+.NV-menu ul {
+    list-style: none; 
+    display: flex;
+    gap: 30px;
+    position: relative;
+    padding-left: 0; 
+    margin: 0;
+}
+
+/*Establece los estilos a los links dentro del nav*/
+.NV-menu a {
+    color: #171717; 
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: block;
+    padding: 10px 0;
+    position: relative; 
+}
+
+/*Controla el sobrayado de los links dentro del nav*/
+.NV-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px; 
+    background-color: #007bff; 
+    transition: width 0.3s ease;
+}
+
+/*Establece que la linea de subrayado de los links dentro del nav aumente de 0 a 100 */
+.NV-menu a:hover::after {
+    width: 100%;
+}
+
+/*Controla los espacios entre los objetos del dropdown*/
+.NV-menu .NV-dropdown-navbar {
+    padding-bottom: 5px; 
+}
+
+/*Establece los estilos para los dropdowns (Submenu)  */
+.NV-menu .NV-submenu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 3px);
+    left: 0;
+    background-color: #ffffff; 
+    padding: 10px;
+    border-radius: 0;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25),
+                0 0 0 1px rgba(0, 0, 0, 0.05);
+    min-width: 330px;
+    z-index: 1001;
+    list-style: none;
+    transform: translateY(20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    will-change: transform, opacity;
+}
+
+/*Establece la visibilidad y la animación de los submenús*/
+.NV-menu .NV-dropdown-navbar.open > .NV-submenu,
+.NV-menu .NV-dropdown-navbar:hover > .NV-submenu {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/*Establece los espacios entre los objtos dentro del dropdown*/
+.NV-menu .NV-submenu li {
+    padding: 0;
+    margin-bottom: 5px;
+}
+
+/*Da estilo a los encales dentro de los submenús*/
+.NV-menu .NV-submenu li a {
+    color: #333333; 
+    text-decoration: none;
+    display: block;
+    padding: 12px 20px;
+    border-radius: 0;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+    position: relative;
+    overflow: hidden;
+    font-weight: 500;
+}
+
+/*Establece estilos para cuando el cursor está sobre los enlaces de los submenús*/
+.NV-menu .NV-submenu li a:hover {
+    background-color: #f0f0f0; 
+    color: #4b4b4b; 
+    transform: translateX(5px); 
+    box-shadow: none; 
+}
+
+/*Establece estilos para las pantallas móviles (Responsive)*/
+@media (max-width: 760px) {
+
+    .NV-mostrar-menu,
+    .NV-esconder-menu {
+        display: block !important;
+    }
+
+    .NV-mostrar-menu {
+        order: -1;
+        margin-left: 18px;
+    }
+
+    .NV-menu-center-wrapper {
+        position: fixed;
+        right: -100%;
+        top: 0;
+        width: 55%;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.95);
+        z-index: 1001;
+        transition: right 0.8s;
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        
+        left: unset;
+        transform: unset;
+    }
+
+    #NV-check:checked ~ .NV-menu-center-wrapper {
+        right: 0;
+    }
+
+    .NV-menu {
+        width: 100%;
+        text-align: center;
+        padding: 100px 0px;
+    }
+    
+    .NV-menu ul {
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+    }
+
+    .NV-menu .NV-list > li {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .NV-menu a {
+        padding: 15px 0;
+        font-size: 1.2em;
+    }
+
+    .NV-esconder-menu {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    .NV-navbar {
+        padding: 0 20px;
+    }
+
+    .NV-logo-link{
+        margin-right: 10px;
+    }
+    
+    /*.NV-logo-link.logo-right {
+        display: none;
+    }*/
+    
+    .NV-menu-center-wrapper > .NV-menu {
+        display: none;
+    }
+    
+    #NV-check:checked ~ .NV-menu-center-wrapper > .NV-menu {
+        display: flex;
+    }
+    
+    .NV-menu .NV-dropdown-navbar > a::after {
+        content: none;
+    }
+
+    .NV-menu .NV-submenu {
+        position: static;
+        display: none;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+        box-shadow: none;
+        background: transparent;
+        padding: 0;
+        margin-top: 10px;
+        text-align: left;
+    }
+    
+    .NV-menu .NV-dropdown-navbar.open > .NV-submenu {
+        display: block;
+    }
+
+    .NV-menu .NV-submenu li a {
+        padding: 8px 30px;
+    }
+    
+    .NV-menu .NV-submenu li a:hover {
+        background-color: #f0f0f0;
+        transform: translateX(5px);
+    }
+}

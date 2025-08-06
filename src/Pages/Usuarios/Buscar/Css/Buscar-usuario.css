@@ -1,0 +1,11 @@
+/*Establece estilos para la linea donde está la caja de búsqueda y la tabla*/
+.BU-first-line{
+    margin-top: 150px;
+}
+
+/*Establece estilos responsive*/
+@media screen and (max-width: 600px) {
+    .BU-first-line{
+        margin-top: 200px;
+    }
+}

@@ -1,0 +1,57 @@
+/*Establece estilos para la línea de la caja de búsqueda.*/
+.MS-first-line{
+    margin-top: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 360px;
+    margin-left: auto;
+}
+
+/*Establece estilos para las lines de las cajas de texto (Nombre y link) y el botón*/
+.MS-thrid-line, .MS-fifth-line{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+    margin-top: 40px;
+
+}
+
+/*Establece estilo para la linea del botón*/
+.MS-fifth-line{
+    margin-bottom: 50px;
+}
+
+/*Establece estilos responsive*/
+@media screen and (max-width: 600px) {
+
+
+    .MS-first-line {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .MS-second-line {
+        width: 100%;
+        margin-left: 150px;
+    }
+
+    .MS-thrid-line, .MS-fifth-line {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /*Establece tamaño de las cajas de texto*/
+    #ID-input{
+        width: 130%;
+    }
+
+    /*Establece distancia entre la caja de búsqueda, título y subtitulo*/
+    #ID-main-container{
+        margin-top: 50px;
+    }
+}

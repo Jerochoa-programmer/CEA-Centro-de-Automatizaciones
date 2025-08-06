@@ -1,0 +1,56 @@
+/*Establece los estilos para la linea donde está la caja de busqueda*/
+.MU-first-line{
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 360px;
+    margin-left: auto;
+}
+
+/*Establece los estilos para la las lineas de las cajas de texto, los radio button y el botón*/
+.MU-thrid-line, .MU-fourth-line, .MU-fifth-line{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+    margin-top: 40px;
+
+}
+
+/*Establece estilos para la linea del botón*/
+.MU-fifth-line{
+    margin-bottom: 50px;
+}
+
+/*Establece estilos responsice*/
+@media screen and (max-width: 600px) {
+
+
+    .MU-first-line {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .MU-second-line {
+        width: 80%;
+        margin-left: 150px;
+    }
+
+    .MU-thrid-line{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .MU-fourth-line{
+        flex-direction: column;
+    }
+
+    #ID-input-MU{
+        width:140%;
+    }
+
+}

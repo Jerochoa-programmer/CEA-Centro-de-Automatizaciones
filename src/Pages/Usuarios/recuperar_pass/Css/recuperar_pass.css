@@ -1,0 +1,60 @@
+/*Establece los estilos para el contenedor principal*/
+.RPASS-container{
+    background-color: white;
+    width: 95%;
+    height: 550px;
+}
+
+/*Establece los estilos para la linea del titulo*/
+.RPASS-first-line{
+    margin-top: none;
+}
+
+/*Establece estilos para la linea de la caja de texto del token*/
+.RPASS-second-line{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 100px;
+}
+
+/*Establece estilos para la linea de las cajas de texto de contraseñas*/
+.RPASS-third-line{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+/*Establece estilos para el contenedor del formulario*/
+.RPASS-main-container{
+    display: grid;
+    place-items: center; 
+    height: 550px;
+}
+
+/*Establece estilos para el título*/
+#ID-header{
+    margin-top: 0px;
+}
+
+/*Establece estilos responsive para la página.*/
+@media screen and (max-width: 600px) {
+    .RPASS-second-line{
+        margin-top: 250px;
+    }
+
+    .RPASS-third-line{
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+
+    .RPASS-container{
+        height: 800px;
+    }
+
+    #ID-input-RP{
+        width: 100%;
+    }
+}

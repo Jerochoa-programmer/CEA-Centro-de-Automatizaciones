@@ -1,0 +1,47 @@
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-thin.otf') format('opentype'); /* 'opentype' es más genérico que 'otf' */
+  font-weight: 100; /* Equivalente a 'thin' */
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-regular.otf') format('opentype');
+  font-weight: 400; /* Equivalente a 'normal' o 'regular' */
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-medium.otf') format('opentype');
+  font-weight: 500; /* Equivalente a 'medium' */
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-semi-bold.otf') format('opentype');
+  font-weight: 600; /* Equivalente a 'semi-bold' */
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-bold.otf') format('opentype');
+  font-weight: 700; /* Equivalente a 'bold' */
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Metropolis';
+  src: url('metropolis-extra-bold.otf') format('opentype');
+  font-weight: 800; /* Equivalente a 'extra-bold' */
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,15 @@
+
+/*Establece estilos para el contendor dónde está la caja de búsqueda y la tabla de sistemas*/
+.BS-first-line {
+    margin-top: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Establece un responsive para el contenedor dónde está la caja de búsqueda y la tabla*/
+@media screen and (max-width: 600px) {
+    .BS-first-line{
+        margin-top: 180px;
+    }
+}

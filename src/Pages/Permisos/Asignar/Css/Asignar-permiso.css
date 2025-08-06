@@ -1,0 +1,23 @@
+.AP-first-line{
+    display: flex;
+    justify-content: center; /* Centrar el contenido */
+    width: 150%; /* Ocupar todo el ancho disponible del main-container */
+    max-width: 400px; /* Ajusta este valor para el ancho de tus inputs/selects */
+    margin-top: 200px;
+
+}
+
+.AP-second-line {
+    display: flex;
+    flex-direction: column; /* Apila la etiqueta y la lista de checkboxes */
+    align-items: flex-start; /* Alinea los elementos a la izquierda */
+    width: 100%;
+    max-width: 450px; /* Ancho máximo para la lista de permisos */
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+    margin-top: 30px;
+}
+

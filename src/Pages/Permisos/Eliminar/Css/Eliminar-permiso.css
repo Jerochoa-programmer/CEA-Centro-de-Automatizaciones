@@ -1,0 +1,34 @@
+/*Establece estilos para la linea de la caja de búsqueda*/
+.EP-first-line{
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:100px
+}
+
+/*Establece estilos para la linea de la tabla*/
+.EP-second-line{
+    justify-content: center;
+    align-items: center;
+}
+
+/*Establece estilos para la linea de la segunda caja de texto*/
+.EP-third-line{
+    margin-top: 20px;
+}
+
+/*Establece estilos para la linea del dropdown*/
+.EP-fourth-line{
+    display: flex;
+    justify-content: center; 
+    width: 100%; 
+    max-width: 400px; 
+    margin-top: 30px;
+}
+
+/*Establece estilos para la linea del botón*/
+.EP-fifth-line{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}

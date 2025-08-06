@@ -1,0 +1,79 @@
+/*Establece estilos para el contenedor principal de la página*/
+.VE-container{
+    background-color: white;
+    width: 95%;
+    height: 550px;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+}
+
+/*Establece estilos para la linea informativa*/
+.VE-second-line{
+    display:block;
+    margin-top: 230px;
+    width: 100%; 
+    text-align: center;
+}
+
+/*Establece estilos para la linea de la caja de texto*/
+.VE-third-line{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 50px;
+}
+
+/*Establece estilos para el contenedor del formulario*/
+.VE-main-container{
+    display:flexbox;
+    place-items: center; 
+    height: 550px;
+    gap:10px;
+}
+
+/*Establece estilos para las lineas informativas*/
+#subtitle-form-VE{
+ font-size: 1em; 
+    font-weight: 700; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1; 
+    background: #000000; 
+    -webkit-background-clip: text; 
+    background-clip: text;
+    -webkit-text-fill-color: transparent; 
+    color: transparent; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+}
+
+/*Establece estilos para las lineas informativas*/
+#subtitle-form-VE{
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*Establece estilos responsive*/
+@media screen and (max-width: 600px) {
+    .VE-container{
+        height: 700px;
+    }
+
+    #ID-header-VE{
+        margin-top: 0px;
+    }
+
+    .VE-second-line{
+        margin-top: 200px;
+        flex-direction: column;
+    }
+    .VE-third-line{
+        flex-direction: column;
+        width: 70%;
+    }
+
+    #ID-input-VE{
+        width: 90%;
+    }
+}

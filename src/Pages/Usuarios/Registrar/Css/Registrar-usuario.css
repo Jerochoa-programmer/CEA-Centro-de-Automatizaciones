@@ -1,0 +1,48 @@
+/*Establece estilos para la linea de las cajas de texto de nombre y correo*/
+.RU-first-line{
+    display: flex;
+    gap: 100px; 
+    max-width: 800px;
+    width: 100%;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+/*Establece estilos para la linea de las cajas de texto de contraseñas*/
+.RU-second-line{
+    display: flex;
+    gap: 100px; 
+    max-width: 800px;
+    width: 100%;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+/*Establece estilos para la linea de los radio buttons*/
+.RU-third-line{
+    margin-top: 50px;
+    gap:50px;
+}
+
+/*Establece estilos para la linea del botón del formulario*/
+.RU-fourth-line{
+    margin-top: 30px;
+}
+
+/*Establece estilos responsive*/
+@media screen and (max-width: 600px) {
+    .RU-first-line{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .RU-second-line{
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    #ID-input-RU{
+        width: 100%;
+    }
+}

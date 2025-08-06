@@ -1,0 +1,435 @@
+/*Establece estilos para el titulo del lobby*/
+.MAIN-Header {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    margin-bottom: 1em;
+    margin-top: 0px; 
+    position: absolute; 
+    top: 85px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/*Establece los estilos para el titulo CEA*/
+#MAIN-title {
+    font-size: 4em; 
+    font-weight: 900; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1; 
+    background: linear-gradient(to bottom, #66CCFF, #00a2ff, #005266); 
+    -webkit-background-clip: text; 
+    background-clip: text;
+    color: transparent; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+}
+
+/*Establece los estilos del subtitulo 'Centro de Automatizaciones'*/
+#MAIN-subtitle{
+    font-size: 2em; 
+    font-weight: 700; 
+    margin: 0; 
+    padding: 0; 
+    background: #000000; 
+    -webkit-background-clip: text; 
+    background-clip: text;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+}
+
+/*Establece estilos para los contenedores principales */
+.MAIN-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: #ffffff; 
+    font-family: 'Metropolis'; 
+    overflow: hidden;
+}
+
+/*Establece estilos para los contenedores en columna*/
+.MAIN-main-container{
+    width:85%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+}
+
+/*Las etiquetas mat select representan los estilos de los dropdown.*/
+.MAIN-mat-select-1 {
+    position: relative;
+    width: 100%; 
+}
+
+/*Establece estilos para el titulo del dropdown*/
+.MAIN-mat-select-1 label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #797979;
+    font-size: 1em;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+/*Establece estilos para el desplegable*/
+.MAIN-mat-select-1 select {
+    margin-top: 40px;
+    width: 100%;
+    padding: 15px;
+    padding-top: 25px; 
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    appearance: none; 
+    background-color: #fff;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007bff%22%20d%3D%22M287%2C197.6c-4.4%2C4.4-10.8%2C6.9-17.6%2C6.9s-13.2-2.5-17.6-6.9L146.2%2C98.8L44.6%2C197.6c-4.4%2C4.4-10.8%2C6.9-17.6%2C6.9s-13.2-2.5-17.6-6.9c-9.7-9.7-9.7-25.3%2C0-35L128.6%2C4.8c4.4-4.4%2C10.8-6.9%2C17.6-6.9s13.2%2C2.5%2C17.6%2C6.9l104.1%2C104.1c4.4%2C4.4%2C6.9%2C10.8%2C6.9%2C17.6c0%2C6.8-2.5%2C13.2-6.9%2C17.6L287%2C197.6z%22%2F%3E%3C%2Fsvg%3E'); /* Flecha personalizada */
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 12px;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+/*Establece estilos para cuando en cursos se posiciona sobre algún objeto del desplegable*/
+.MAIN-mat-select-1 select:focus {
+    border-color: #007bff;
+}
+
+/*Controla la animación y estilos de la etiqueta flotante de label*/
+.MAIN-mat-select-1 select:focus + label,
+.MAIN-mat-select-1 select:not([value=""]) + label { 
+    top: 5px;
+    left: 10px;
+    font-size: 0.75em;
+    color: #007bff;
+    background-color: #f9f9f9;
+    padding: 0 5px;
+}
+
+/*Establece los estilos para las listas de checkbox */
+.MAIN-checkbox-list-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px; 
+    font-size: 1.1em;
+}
+
+/*Establece los estilos para los objetos dentro de la lista*/
+.MAIN-permissions-checkbox-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 250px;
+    overflow-y: auto; 
+    padding-right: 10px; 
+}
+
+/*Establece los estilos para los checkbox*/
+.MAIN-checkbox-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px; 
+    cursor: pointer;
+    padding: 5px 0;
+    border-bottom: 1px dashed #eee; 
+}
+
+/*Elimina el borde establecido por defecto del ultimo objeto en la lista de checkboxes*/
+.MAIN-checkbox-item:last-child {
+    border-bottom: none;
+}
+
+/*Estiliza los checkboxes dentro de la lista*/
+.MAIN-checkbox-item input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2); 
+    cursor: pointer;
+}
+
+/*Establece estilos para los textos de los checkbox*/
+.MAIN-checkbox-item label {
+    display: flex;
+    align-items: center;
+    font-size: 0.95em;
+    color: #444;
+    cursor: pointer;
+}
+
+Estiliza el texto de los checkbox
+.MAIN-checkbox-item .MAIN-permission-code {
+    font-weight: bold;
+    color: #007bff; 
+    margin-right: 5px;
+}
+
+/*Estiliza el botón*/
+.MAIN-button-name {
+  margin-bottom: 25px;
+  align-items: center;
+  appearance: none;
+  background-color: #fcfcfd;
+  border-radius: 4px;
+  border-width: 0;
+  box-shadow:
+    rgba(45, 35, 66, 0.2) 0 2px 4px,
+    rgba(45, 35, 66, 0.15) 0 7px 13px -3px,
+    #d6d6e7 0 -3px 0 inset;
+  box-sizing: border-box;
+  color: #36395a;
+  cursor: pointer;
+  display: inline-flex;
+  height: 48px;
+  justify-content: center;
+  line-height: 1;
+  list-style: none;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  position: relative;
+  text-align: left;
+  text-decoration: none;
+  transition:
+    box-shadow 0.15s,
+    transform 0.15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  will-change: box-shadow, transform;
+  font-size: 18px;
+}
+
+/*Estiliza el botón cuando el cursor da click al botón*/
+.MAIN-button-name:focus {
+  box-shadow:
+    #d6d6e7 0 0 0 1.5px inset,
+    rgba(45, 35, 66, 0.4) 0 2px 4px,
+    rgba(45, 35, 66, 0.3) 0 7px 13px -3px,
+    #d6d6e7 0 -3px 0 inset;
+}
+
+/*Estiliza el botón cuando el cursor está encima del botón*/
+.MAIN-button-name:hover {
+  box-shadow:
+    rgba(45, 35, 66, 0.3) 0 4px 8px,
+    rgba(45, 35, 66, 0.2) 0 7px 13px -3px,
+    #d6d6e7 0 -3px 0 inset;
+  transform: translateY(-2px);
+}
+
+/*Define estilos para cuando el cursor da click al botón*/
+.MAIN-button-name:active {
+  box-shadow: #d6d6e7 0 3px 7px inset;
+  transform: translateY(2px);
+}
+
+/*Establece estilos para contendores de las páginas de búsqueda*/
+.MAIN-search-container {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/*Establece estilos para la caja de búsqueda*/
+.MAIN-search-input {
+    width: 110%; 
+    max-width: 500px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; 
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+/*Establece estilos para cuando el input está enfocado*/
+.MAIN-search-input:focus {
+    border-color: #007bff;
+}
+
+/*Establece estilos para las tablas*/
+.MAIN-user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+}
+
+/*Establece estilos para las filas y las columnas de las tablas*/
+.MAIN-user-table th,
+.MAIN-user-table td {
+    border: 1px solid #e0e0e0; 
+    padding: 12px 15px;
+    text-align: left;
+}
+
+/*Establece estilos para los encabezados de las columnass de la tabla*/
+.MAIN-user-table th {
+    background-color: #f8f9fa; 
+    color: #495057; 
+    font-weight: bold;
+}
+
+/*Establece el color de fondo de las filas de las tablas*/
+.MAIN-user-table tbody tr:nth-child(even) {
+    background-color: #fefefe; 
+}
+
+/*Establece estilos para cuando el cursor está sobre alguna fila de la tabla*/
+.MAIN-user-table tbody tr:hover {
+    background-color: #caebff; 
+    cursor: pointer;
+}
+
+/*Establece estilo para la información registrada en las tablas. */
+.MAIN-user-table td[colspan="3"] {
+    text-align: center;
+    font-style: italic;
+    color: #888;
+    padding: 25px;
+    background-color: #fff;
+}
+
+/*Establece estilos para las cajas de texto de ingresos de datos. (No los de búsqueda)*/
+.MAIN-mat-input-1 {
+  position: relative;
+  font-size: inherit;
+  width: 400px;
+}
+
+/*Establece estilos para el input de la caja de texto*/
+.MAIN-mat-input-1 input {
+  border-width: 0 0 1px;
+  outline: none;
+  background-color: #0000000a;
+  border-radius: 4px 4px 0 0;
+  padding: 1.8em 0.75em 0.75em;
+  border-color: #8c8c8c;
+  border-style: solid;
+  font-size: inherit;
+  transition: 0.1s;
+  width: 100%;
+}
+
+/*Establece estilos para cuando el cursor se encuentra sobre la caja de texto*/
+.MAIN-mat-input-1 input:hover,
+.MAIN-mat-input-1 input:focus {
+  border-bottom-width: 2px;
+  padding-bottom: calc(0.75em - 1px);
+}
+
+/*Establece estilos para cuando el cursor se encuentra sobre la caja de texto*/
+.MAIN-mat-input-1 input:hover {
+  border-color: #121212;
+}
+/*Establece estilos para cuando la caja de texto se encuentra seleccionada*/
+.MAIN-mat-input-1 input:focus {
+  border-color: #2196f3;
+}
+
+/*Establece estilos para el título de la caja de texto*/
+.MAIN-mat-input-1 label {
+  position: absolute;
+  top: 1.4em;
+  left: 1em;
+  pointer-events: none;
+  transition: 0.2s;
+  color: #0009;
+}
+
+/*Establece estilos para el título de la caja de texto cuando la caja se encuentra seleccionada*/
+.MAIN-mat-input-1:has(input:focus) label {
+  color: #2196f3;
+}
+
+/*Establece estilos cuando la caja de texto se encuentra seleccionada*/
+.MAIN-mat-input-1:has(input:focus) label,
+.MAIN-mat-input-1:not(:has(input:placeholder-shown)) label {
+  top: 0.75em;
+  font-size: 0.8em;
+}
+
+/*Establece estilos al placeholder */
+.MAIN-mat-input-1 input::placeholder {
+  opacity: 0;
+  transition: 0.2s;
+  color: #aaa;
+}
+
+/*Establece estilos al placeholder cuando la caja se encuentra seleccionada*/
+.MAIN-mat-input-1 input:focus::placeholder {
+  opacity: 1;
+}
+
+
+.MAIN-role-selection {
+    display: flex;
+    gap: 40px; /* Espacio entre las opciones de rol */
+    margin-top: 20px; /* Margen superior para separarlo de la línea anterior */
+    margin-bottom: 20px; /* Margen inferior */
+    width: 100%;
+    justify-content: center; /* Centra las opciones de rol */
+    flex-wrap: wrap; /* Permite que se envuelvan en pantallas pequeñas */
+}
+
+.MAIN-role-option {
+    display: flex;
+    align-items: center; /* Alinea el checkbox/radio con el texto */
+    gap: 10px; /* Espacio entre el input y la etiqueta */
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.MAIN-role-option input[type="radio"] {
+    /* Estilos básicos para el radio button */
+    -webkit-appearance: none; /* Oculta la apariencia por defecto en WebKit */
+    -moz-appearance: none; /* Oculta la apariencia por defecto en Mozilla */
+    appearance: none; /* Oculta la apariencia por defecto */
+    width: 20px;
+    height: 20px;
+    border: 2px solid #007bff; /* Borde azul */
+    border-radius: 50%; /* Forma circular para radio button */
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease-in-out;
+}
+
+.MAIN-role-option input[type="radio"]:checked {
+    background-color: #007bff; /* Fondo azul cuando está seleccionado */
+    border-color: #007bff; /* Borde azul cuando está seleccionado */
+}
+
+.MAIN-role-option input[type="radio"]:checked::before {
+    content: '';
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: white; /* Punto blanco central */
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.MAIN-role-option label {
+    cursor: pointer;
+    user-select: none; /* Evita que el texto se seleccione al hacer clic */
+}
+
+.MAIN-role-option:hover label {
+    color: #0056b3; /* Un azul más oscuro al pasar el ratón */
+}

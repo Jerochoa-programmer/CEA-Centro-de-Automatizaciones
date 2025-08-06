@@ -1,0 +1,48 @@
+/*Establece los estilos para la linea donde está la caja de busqueda*/
+.EU-first-line{
+    margin-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 360px;
+    margin-left: auto;
+}
+
+/*Establece los estilos para la las lineas de las cajas de texto, los radio button y el botón*/
+.EU-thrid-line, .EU-fourth-line, .EU-fifth-line{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+    margin-top: 40px;
+
+}
+
+/*Establece estilos para la linea del botón*/
+.EU-fifth-line{
+    margin-bottom: 50px;
+}
+
+/*Establece estilos responsice*/
+@media screen and (max-width: 600px) {
+
+
+    .EU-first-line {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .EU-second-line {
+        width: 100%;
+        margin-left: 150px;
+    }
+
+    .EU-thrid-line{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+}

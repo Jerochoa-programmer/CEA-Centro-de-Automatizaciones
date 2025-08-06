@@ -1,0 +1,48 @@
+/* Media query para pantallas pequeñas, como teléfonos móviles */
+@media screen and (max-width: 600px) {
+
+    /* Oculta el encabezado de la tabla */
+    #ID-table thead {
+        display: none;
+    }
+
+    /* Hace que cada fila se comporte como un bloque */
+    #ID-table,
+    #ID-table tbody,
+    #ID-table tr,
+    #ID-table td {
+        display: block;
+        width:80%;
+    }
+
+    /* Elimina el borde de la celda */
+    #ID-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #e0e0e0;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    
+    /* Configura cada celda para que se muestre como un elemento en bloque */
+    #ID-table td {
+        text-align: right; /* Alinea el texto a la derecha */
+        padding-left: 50%; /* Deja espacio para la etiqueta */
+        position: relative;
+        word-wrap: break-word; /* Rompe la palabra para que se ajuste al ancho de la celda */
+        word-break: break-all; /* Fuerza el salto de línea en cualquier punto si es necesario */
+        hyphens: auto; 
+    }
+    
+    /* Usa un pseudo-elemento para mostrar la etiqueta */
+    #ID-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 50%;
+        padding-left: 15px;
+        font-weight: bold;
+        text-align: left; /* Alinea la etiqueta a la izquierda */
+        background-color: #f8f9fa;
+        color: #495057;
+        box-sizing: border-box;
+    }
+}

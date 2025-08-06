@@ -1,0 +1,27 @@
+/*Establece estilos para la línea donde se aloja las cajas de texto para el nombre y link del sistem */
+.RS-first-line{
+    display: flex;
+    gap: 100px; 
+    max-width: 800px;
+    width: 100%;
+    justify-content: center;
+}
+
+/*Establece estilos para la línea donde está el botón de formulario */
+.RS-second-line{
+    display: flex;
+    justify-content: center; 
+    width: 100%; 
+    max-width: 400px; 
+    margin-top: 50px;
+}
+
+/*Establece el responsive para las cajas de texto*/
+@media screen and (max-width: 600px) {
+    .RS-first-line{
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        margin-left: 0;
+    }
+}

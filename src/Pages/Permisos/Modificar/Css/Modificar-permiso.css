@@ -1,0 +1,30 @@
+/*Establece estilos para la línea donde está alojada la caja de búsqueda*/
+.MP-first-line{
+    margin-top: 200px;
+}
+
+/*Establece estilos para la linea donde está alojada la tabla de permisos*/
+.EP-second-line{
+    justify-content: center;
+    align-items: center;
+}
+
+/*Establece estilos a la línea donde está alojada la segunda caja de texto*/
+.MP-third-line{
+    margin-top: 20px;
+}
+
+/*Establece estilos a la línea dónde está alojado el dropdown*/
+.MP-fourth-line{
+    display: flex;
+    justify-content: center; 
+    width: 100%; 
+    max-width: 400px; 
+    margin-top: 30px;
+}
+
+/*Establece estilos a la línea donde está alojado el botón del formulario*/
+.MP-fifth-line{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
